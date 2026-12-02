@@ -167,4 +167,5 @@ Note: `.gitignore` does not automatically untrack files that were committed prev
 
 ## License
 
-No license has been specified yet.
+This project is licensed under the MIT License.
+See the [LICENSE](./LICENSE) file for details.
