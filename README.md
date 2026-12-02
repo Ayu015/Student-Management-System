@@ -59,8 +59,8 @@ student-management/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Ayu015/CRUD-FORM-MongoDB-.git
-cd CRUD-FORM-MongoDB-
+git clone https://github.com/Ayu015/Student-Management-System.git
+cd Student-Management-System
 ```
 
 ### 2. Create the MariaDB database and table
